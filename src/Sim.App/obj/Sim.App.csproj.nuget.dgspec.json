@@ -1,0 +1,382 @@
+{
+  "format": 1,
+  "restore": {
+    "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.App\\Sim.App.csproj": {}
+  },
+  "projects": {
+    "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.App\\Sim.App.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.App\\Sim.App.csproj",
+        "projectName": "Sim.App",
+        "projectPath": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.App\\Sim.App.csproj",
+        "packagesPath": "C:\\Users\\shuo\\.nuget\\packages\\",
+        "outputPath": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.App\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "E:\\APP_DATA\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\shuo\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0-windows7.0": {
+            "targetAlias": "net9.0-windows",
+            "projectReferences": {
+              "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Core\\Sim.Core.csproj": {
+                "projectPath": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Core\\Sim.Core.csproj"
+              },
+              "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Devices\\Sim.Devices.csproj": {
+                "projectPath": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Devices\\Sim.Devices.csproj"
+              },
+              "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Protocols\\Sim.Protocols.csproj": {
+                "projectPath": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Protocols\\Sim.Protocols.csproj"
+              },
+              "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Transport\\Sim.Transport.csproj": {
+                "projectPath": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Transport\\Sim.Transport.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0-windows7.0": {
+          "targetAlias": "net9.0-windows",
+          "dependencies": {
+            "CommunityToolkit.Mvvm": {
+              "target": "Package",
+              "version": "[8.4.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.315/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Core\\Sim.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Core\\Sim.Core.csproj",
+        "projectName": "Sim.Core",
+        "projectPath": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Core\\Sim.Core.csproj",
+        "packagesPath": "C:\\Users\\shuo\\.nuget\\packages\\",
+        "outputPath": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "E:\\APP_DATA\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\shuo\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.315/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Devices\\Sim.Devices.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Devices\\Sim.Devices.csproj",
+        "projectName": "Sim.Devices",
+        "projectPath": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Devices\\Sim.Devices.csproj",
+        "packagesPath": "C:\\Users\\shuo\\.nuget\\packages\\",
+        "outputPath": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Devices\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "E:\\APP_DATA\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\shuo\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Core\\Sim.Core.csproj": {
+                "projectPath": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Core\\Sim.Core.csproj"
+              },
+              "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Protocols\\Sim.Protocols.csproj": {
+                "projectPath": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Protocols\\Sim.Protocols.csproj"
+              },
+              "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Transport\\Sim.Transport.csproj": {
+                "projectPath": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Transport\\Sim.Transport.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.315/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Protocols\\Sim.Protocols.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Protocols\\Sim.Protocols.csproj",
+        "projectName": "Sim.Protocols",
+        "projectPath": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Protocols\\Sim.Protocols.csproj",
+        "packagesPath": "C:\\Users\\shuo\\.nuget\\packages\\",
+        "outputPath": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Protocols\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "E:\\APP_DATA\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\shuo\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Core\\Sim.Core.csproj": {
+                "projectPath": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Core\\Sim.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.315/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Transport\\Sim.Transport.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Transport\\Sim.Transport.csproj",
+        "projectName": "Sim.Transport",
+        "projectPath": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Transport\\Sim.Transport.csproj",
+        "packagesPath": "C:\\Users\\shuo\\.nuget\\packages\\",
+        "outputPath": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Transport\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "E:\\APP_DATA\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\shuo\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Core\\Sim.Core.csproj": {
+                "projectPath": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Core\\Sim.Core.csproj"
+              },
+              "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Protocols\\Sim.Protocols.csproj": {
+                "projectPath": "F:\\shuoshuo\\Desktop\\MODBUSTCP_TCP仿真\\src\\Sim.Protocols\\Sim.Protocols.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "System.IO.Ports": {
+              "target": "Package",
+              "version": "[10.0.14, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.315/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
